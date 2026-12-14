@@ -1,4 +1,4 @@
-# UN 대북제재와 북한 대응 분석
+# nk-sanctions-analysis — UN 대북제재와 북한 대응 분석
 
 UN 안보리 대북제재 결의안 시점을 기준으로 북한의 무역 변화와 국내 언론 보도 경향을 분석한 연구 프로젝트입니다.
 
@@ -44,4 +44,3 @@ python3 ollama.py --reset   # 처음부터 다시 분류
 ```
 
 `ollama.py`의 `DB_PATH`를 DB 파일 위치에 맞게 바꾸세요. Comtrade 데이터 수집에는 API 키가 필요합니다(`COMTRADE_API_KEY` 환경변수).
-# nk-sanctions-analysis
