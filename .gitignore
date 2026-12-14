@@ -1,0 +1,12 @@
+# DB 파일은 1.1GB로 GitHub 용량 제한(100MB)을 넘어서 제외
+*.db
+*.db-journal
+
+# 개인 설정
+.claude/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
