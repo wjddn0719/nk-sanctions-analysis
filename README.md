@@ -44,3 +44,4 @@ python3 ollama.py --reset   # 처음부터 다시 분류
 ```
 
 `ollama.py`의 `DB_PATH`를 DB 파일 위치에 맞게 바꾸세요. Comtrade 데이터 수집에는 API 키가 필요합니다(`COMTRADE_API_KEY` 환경변수).
+# nk-sanctions-analysis
